@@ -1,16 +1,15 @@
 ## basic_sql
 
-Practice queries covering fundamental SQL operations in PostgreSQL.
+Fundamental SQL queries and practice exercises in PostgreSQL.
 
 ## Objectives
 
-• Practice writing clean queries to filter, sort, and group data.
-• Build fluency in combining relational tables and summarizing datasets.
+- Practice core SQL queries for data retrieval, filtering, and sorting.
+- Build fluency in summarizing datasets and joining relational tables.
 
-## Topics Covered
+## Tech Stack
 
-• Data Retrieval: SELECT, DISTINCT, LIMIT
-• Filtering & Sorting: WHERE, IN, BETWEEN, LIKE, ORDER BY
-• Aggregations: COUNT, SUM, AVG, MIN, MAX, GROUP BY, HAVING
-• Joins: INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL JOIN
+- **Database:**          PostgreSQL
+- **Tool:**              pgAdmin 4
+- **Source editor:**     VS code
 
