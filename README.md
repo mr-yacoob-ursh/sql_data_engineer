@@ -7,8 +7,8 @@ A personal repository documenting my SQL and PostgreSQL practice for Data Engine
 - Build a strong database foundation using PostgreSQL and schema design.
 
 ## Tech Stack
-- **Database:** PostgreSQL
-- **Tool:** pgAdmin 4
-- **Source editor:** VS code
+- **Database:**          PostgreSQL
+- **Tool:**              pgAdmin 4
+- **Source editor:**     VS code
 
 
